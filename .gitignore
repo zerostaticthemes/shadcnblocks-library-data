@@ -1,8 +1,6 @@
 # dependencies
 /node_modules
 
-# generated data (keep small sample JSONs tracked)
-/data/orders-ecommerce-[0-9]*.json
 
 # misc
 .DS_Store
